@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PURDUE UNIVERSITY 🎓</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>PURDUE UNIVERSITY 🎓</h1>
+    <nav>
+      <a href="#students">👩‍🎓 Students</a>
+      <a href="#courses">📚 Courses</a>
+      <a href="#announcements">📢 Announcements</a>
+      <a href="#gallery">🖼️ Gallery</a>
+      <a href="#fees">💰 Fees Details</a>
+      <a href="#faculty">👨‍🏫 Faculty</a>
+      <a href="#timetable">🗓️ Timetable</a>
+      <a href="#events">🎈 Events</a>
+      <a href="#login">🔐 Login</a>
+      <a href="#profile">🧑‍💼 Student Profile</a>
+      <a href="#results">📊 Results</a>
+      <a href="#contact">📞 Contact Us</a>
+      <a href="#downloads">⬇️ Downloads</a>
+      <a href="#feedback">💬 Feedback</a>
+      <a href="#news">📰 News</a>
+    </nav>
+  </header>
+  <main>
+    <section id="students">
+      <h2>👩‍🎓 Student List</h2>
+      <input type="text" id="searchStudent" placeholder="Search student by name 🔍">
+      <button onclick="addStudent()">➕ Add Student</button>
+      <ul id="studentList">
+        <li><img src="harini.jpg" alt="Harini" style="width:32px;height:32px;border-radius:50%;margin-right:8px;">Harini 👩‍🎓</li>
+        <li><img src="shivamani.jpg" alt="Shivamani" style="width:32px;height:32px;border-radius:50%;margin-right:8px;">Shivamani 👨‍🎓</li>
+        <li><img src="hani.jpg" alt="Hani" style="width:32px;height:32px;border-radius:50%;margin-right:8px;">Hani 👨</li>
+        <li><img src="shiva.jpg" alt="Shiva" style="width:32px;height:32px;border-radius:50%;margin-right:8px;">shiva 😀</li>
+      </ul>
+    </section>
+
+    <section id="fees">
+      <h2>💰 Fees Details</h2>
+      <ul id="feesList">
+        <li>Harini 👩‍🎓 - ₹25,000 <button>Update Fees</button></li>
+        <li>Shivamani 👨‍🎓 - ₹30,000 <button>Update Fees</button></li>
+        <li>Hani 👨 - ₹28,000 <button>Update Fees</button></li>
+        <li>shiva 😀 - ₹27,000 <button>Update Fees</button></li>
+      </ul>
+    </section>
+
+    <section id="courses">
+      <h2>📚 Courses</h2>
+      <ul id="courseList">
+        <li>Computer Science Engineering 💻</li>
+        <li>Mechanical Engineering ⚙️</li>
+        <li>Architecture 🏛️</li>
+        <li>Civil Engineering 🏗️</li>
+        <li>Environmental Engineering 🌱</li>
+      </ul>
+    </section>
+
+    <section id="announcements">
+      <h2>📢 Announcements</h2>
+      <img src="announcements.jpg" alt="Announcements Graphic">
+      <div id="announcementBoard">
+        <ul>
+          <li>Exam starts next Monday 📅</li>
+          <li>Annual Fest this Friday 🎉</li>
+          <li>Library will be closed on Sunday 📚</li>
+          <li>New courses available for registration 📝</li>
+          <li>Sports meet scheduled for next month 🏅</li>
+          <li>Scholarship applications open until 15th Sept 🎓</li>
+          <li>Guest lecture by Dr. Rao on 10th Sept 🗣️</li>
+          <li>Campus Wi-Fi upgrade completed 🚀</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>🖼️ Gallery</h2>
+      <div class="carousel-row">
+        <img src="campus1.jpg" alt="Campus 1">
+        <img src="campus2.jpg" alt="Campus 2">
+        <img src="campus3.jpg" alt="Campus 3">
+      </div>
+      <div class="carousel-row">
+        <img src="campus4.jpg" alt="Campus 4">
+        <img src="campus5.jpg" alt="Campus 5">
+        <img src="campus6.jpg" alt="Campus 6">
+      </div>
+    </section>
+
+    <section id="faculty">
+      <h2>👨‍🏫 Faculty/Staff Directory</h2>
+      <ul id="facultyList">
+        <li>
+          <strong>Dr. Rao</strong> - Head of Computer Science<br>
+          <em>PhD in Artificial Intelligence, 15 years teaching experience. Research interests: Machine Learning, Data Science.</em>
+        </li>
+        <li>
+          <strong>Prof. Meera</strong> - Mechanical Engineering<br>
+          <em>M.Tech in Robotics, 10 years teaching. Specializes in CAD/CAM and industrial automation.</em>
+        </li>
+        <li>
+          <strong>Dr. John</strong> - Architecture<br>
+          <em>PhD in Urban Design, 12 years experience. Focuses on sustainable architecture and smart cities.</em>
+        </li>
+        <li>
+          <strong>Prof. Priya</strong> - Civil Engineering<br>
+          <em>M.Tech in Structural Engineering, 8 years teaching. Expert in bridge design and earthquake engineering.</em>
+        </li>
+        <li>
+          <strong>Dr. Kumar</strong> - Environmental Engineering<br>
+          <em>PhD in Environmental Science, 14 years experience. Works on water treatment and pollution control.</em>
+        </li>
+      </ul>
+    </section>
+
+    <section id="timetable">
+      <h2>🗓️ Timetable/Schedule</h2>
+      <div id="timetableBoard">
+        <table style="width:100%;background:rgba(255,255,255,0.1);color:#222;">
+          <tr><th>Day</th><th>9am-11am</th><th>11am-1pm</th><th>2pm-4pm</th></tr>
+          <tr><td>Mon</td><td>CS</td><td>Math</td><td>Physics</td></tr>
+          <tr><td>Tue</td><td>Mech</td><td>CS</td><td>Arch</td></tr>
+          <tr><td>Wed</td><td>Civil</td><td>Env</td><td>CS</td></tr>
+          <tr><td>Thu</td><td>Arch</td><td>Mech</td><td>Math</td></tr>
+          <tr><td>Fri</td><td>Env</td><td>Civil</td><td>CS</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>🎈 Events Calendar</h2>
+      <div id="eventsBoard">
+        <ul>
+          <li>Annual Fest - Sept 5</li>
+          <li>Sports Meet - Oct 10</li>
+          <li>Guest Lecture - Sept 10</li>
+          <li>Scholarship Deadline - Sept 15</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="login">
+      <h2>🔐 Login</h2>
+      <form id="loginForm">
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p>Students and faculty can login to access personalized features.</p>
+    </section>
+
+    <section id="profile">
+      <h2>🧑‍💼 Student Profile</h2>
+      <div id="profileBoard">
+        <div class="student-profile">
+          <img src="harini.jpg" alt="Harini" style="width:64px;height:64px;border-radius:50%;margin-bottom:8px;">
+          <p><strong>Name:</strong> Harini 👩‍🎓</p>
+          <p><strong>Course:</strong> Computer Science Engineering</p>
+          <p><strong>Email:</strong> harini@purdue.edu</p>
+          <p><strong>Attendance:</strong> 95%</p>
+          <p><strong>Fees:</strong> ₹25,000</p>
+        </div>
+        <div class="student-profile">
+          <img src="shivamani.jpg" alt="Shivamani" style="width:64px;height:64px;border-radius:50%;margin-bottom:8px;">
+          <p><strong>Name:</strong> Shivamani 👨‍🎓</p>
+          <p><strong>Course:</strong> Mechanical Engineering</p>
+          <p><strong>Email:</strong> shivamani@purdue.edu</p>
+          <p><strong>Attendance:</strong> 92%</p>
+          <p><strong>Fees:</strong> ₹30,000</p>
+        </div>
+        <div class="student-profile">
+          <img src="hani.jpg" alt="Hani" style="width:64px;height:64px;border-radius:50%;margin-bottom:8px;">
+          <p><strong>Name:</strong> Hani 👨</p>
+          <p><strong>Course:</strong> Architecture</p>
+          <p><strong>Email:</strong> hani@purdue.edu</p>
+          <p><strong>Attendance:</strong> 90%</p>
+          <p><strong>Fees:</strong> ₹28,000</p>
+        </div>
+        <div class="student-profile">
+          <img src="shiva.jpg" alt="Shiva" style="width:64px;height:64px;border-radius:50%;margin-bottom:8px;">
+          <p><strong>Name:</strong> shiva 😀</p>
+          <p><strong>Course:</strong> Civil Engineering</p>
+          <p><strong>Email:</strong> shiva@purdue.edu</p>
+          <p><strong>Attendance:</strong> 88%</p>
+          <p><strong>Fees:</strong> ₹27,000</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="results">
+      <h2>📊 Results/Grades</h2>
+      <div id="resultsBoard">
+        <table style="width:100%;background:rgba(255,255,255,0.1);color:#222;">
+          <tr><th>Subject</th><th>Grade</th></tr>
+          <tr><td>CS</td><td>A</td></tr>
+          <tr><td>Math</td><td>B+</td></tr>
+          <tr><td>Physics</td><td>A-</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>📞 Contact Us</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p>Email: info@purdue.edu | Phone: +1-800-123-4567</p>
+    </section>
+
+    <section id="downloads">
+      <h2>⬇️ Downloads/Resources</h2>
+      <ul id="downloadsList">
+        <li><a href="syllabus.pdf" download>Syllabus PDF</a></li>
+        <li><a href="calendar.pdf" download>Academic Calendar</a></li>
+        <li><a href="forms.zip" download>Application Forms</a></li>
+      </ul>
+    </section>
+
+    <section id="feedback">
+      <h2>💬 Feedback/Support</h2>
+      <form id="feedbackForm">
+        <textarea placeholder="Your feedback or support request" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p>We value your feedback! Please let us know how we can improve.</p>
+    </section>
+
+    <section id="news">
+      <h2>📰 News/Blog</h2>
+      <div id="newsBoard">
+        <ul>
+          <li>Wi-Fi upgrade completed across campus 🚀</li>
+          <li>New research lab inaugurated 🧪</li>
+          <li>Scholarship results announced 🎓</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 PURDUE UNIVERSITY 🎓</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
